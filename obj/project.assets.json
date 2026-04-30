@@ -74,11 +74,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Mes Fichiers\\Logiciels\\GitHub\\poo-Angry-birds\\..csproj",
+      "projectUniqueName": "C:\\Mes Fichiers\\Logiciels\\GitHub\\angry-bird\\..csproj",
       "projectName": ".",
-      "projectPath": "C:\\Mes Fichiers\\Logiciels\\GitHub\\poo-Angry-birds\\..csproj",
+      "projectPath": "C:\\Mes Fichiers\\Logiciels\\GitHub\\angry-bird\\..csproj",
       "packagesPath": "C:\\Users\\simon\\.nuget\\packages\\",
-      "outputPath": "C:\\Mes Fichiers\\Logiciels\\GitHub\\poo-Angry-birds\\obj\\",
+      "outputPath": "C:\\Mes Fichiers\\Logiciels\\GitHub\\angry-bird\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\simon\\AppData\\Roaming\\NuGet\\NuGet.Config",
